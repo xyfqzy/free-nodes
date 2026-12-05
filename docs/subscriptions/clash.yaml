@@ -379,7 +379,7 @@ proxies:
   uuid: 7f3829ae-01c3-47f6-a98b-27e892669167
   xudp: true
 - client-fingerprint: firefox
-  name: '🇳🇱NL - udptoos.com #7'
+  name: 🇫🇮FI - udptoos.com
   network: tcp
   port: '443'
   reality-opts:
