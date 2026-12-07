@@ -1,36 +1,6 @@
 proxies:
 - fingerprint: ''
-  name: 🇹🇼TW - udptoos.com
-  password: 2902c46c8493
-  port: '443'
-  server: rtifgjdr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-  username: 2902c46c8493
-- fingerprint: ''
-  name: '🇹🇼TW - udptoos.com #2'
-  password: 0324fbc29561
-  port: '443'
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-  username: 0324fbc29561
-- fingerprint: ''
   name: 🇭🇰HK - udptoos.com
-  password: 2902c46c8493
-  port: '443'
-  server: ibsdsf.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-  username: 2902c46c8493
-- fingerprint: ''
-  name: '🇭🇰HK - udptoos.com #2'
   password: 0324fbc29561
   port: '443'
   server: 5641sdds.df6h451rh.xin
@@ -39,294 +9,161 @@ proxies:
   type: anytls
   udp: true
   username: 0324fbc29561
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  encryption: none
-  name: 🇺🇸US - udptoos.com
-  network: ws
+- name: 🇧🇪BE - udptoos.com
+  password: ''
   port: '443'
-  server: 172.67.67.89
-  servername: 1.proxy2.us.ci.
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    headers:
-      Host: 1.proxy2.us.ci.
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /?ed=2560
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇺🇸US - udptoos.com #2'
-  network: ws
-  port: '443'
-  server: 172.66.0.172
-  servername: wallweb-4r0.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
-  ws-opts:
-    headers:
-      Host: wallweb-4r0.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/46.0.2490.80 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇷🇺RU - udptoos.com
-  network: xhttp
-  port: '443'
-  server: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
-  xudp: true
-- client-fingerprint: ios
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '🇹🇼TW - udptoos.com #3'
-  network: tcp
-  port: '47396'
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  xudp: true
-- client-fingerprint: edge
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 🇩🇪DE - udptoos.com
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 153.56.230.6
-  servername: 0592efg.us8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xudp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪DE - udptoos.com #2'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: '443'
-  server: 47.254.149.216
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇺🇸US - udptoos.com #3'
-  network: ws
-  port: '8443'
-  server: 172.66.0.118
-  servername: senflarelink-node-m3bfbn.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like
-        Gecko) Chrome/26.0.1410.64 Safari/537.31
-    path: /flow=
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇷🇺RU - udptoos.com #2'
-  network: xhttp
-  port: '443'
-  server: 201.34.142.108
-  servername: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇺🇸US - udptoos.com #4'
-  network: ws
-  port: '8443'
-  server: 104.17.139.12
-  servername: senflarelink-node-m3bfbn.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /flow=
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇬SG - udptoos.com
-  network: ws
-  port: '8443'
-  server: 161.118.227.139
-  servername: senflarelink-node-m3bfbn.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /flow=
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇳🇱NL - udptoos.com
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  server: 13.141.36.121
-  servername: bdc5a0t.lt1.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: '🇷🇺RU - udptoos.com #3'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  server: 45.15.179.54
-  servername: bdc5a0t.lt4.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸US - udptoos.com #5'
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: '443'
-  server: 104.21.79.17
-  skip-cert-verify: false
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.89 Safari/537.36
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- client-fingerprint: ios
-  name: '🇳🇱NL - udptoos.com #2'
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  server: 13.141.36.136
-  servername: fc82dfx.nl8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xhttp-opts:
-    mode: auto
-    path: /0616f2d729aa
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: '🇺🇸US - udptoos.com #6'
-  network: ws
-  port: '443'
-  server: 104.27.109.16
-  servername: jLDmwA9CfRug7b03Cr1vs.paGes.DEV
-  tls: true
-  type: vless
-  udp: true
-  uuid: 67ab86b7-69fb-41bf-8967-290cbd08f0ac
-  ws-opts:
-    headers:
-      Host: jldmwa9cfrug7b03cr1vs.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/56.0.2924.87 Safari/537.36
-    path: /vl/43gYvFJEPmUtPFSZ?ed=2560
-  xudp: true
-- fingerprint: ''
-  name: 🇬🇧GB - udptoos.com
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: '443'
-  server: gb002.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
-  sni: gb002.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-  username: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-- fingerprint: ''
-  name: '🇸🇬SG - udptoos.com #2'
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: '443'
-  server: sg001.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
-  sni: sg001.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-  username: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-- down: ''
-  fingerprint: ''
-  name: '🇩🇪DE - udptoos.com #3'
-  obfs: ''
-  obfs-password: ''
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: '443'
-  server: 177.3.221.167
+  server: 146.70.123.98
   skip-cert-verify: true
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  type: hysteria2
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: '🇩🇪DE - udptoos.com #4'
-  obfs: ''
-  obfs-password: ''
-  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  type: http
+  username: ''
+- name: 🇩🇪DE - udptoos.com
+  password: ''
+  port: '9002'
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '🇩🇪DE - udptoos.com #2'
+  password: None
+  port: '9002'
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '🇩🇪DE - udptoos.com #3'
+  password: ''
+  port: '9002'
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇫🇷FR - udptoos.com
+  password: ''
+  port: '6103'
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇳🇱NL - udptoos.com
+  password: ''
   port: '443'
-  server: 2.27.41.111
-  skip-cert-verify: false
-  sni: de.alderfield.apruxdomain.xyz
-  type: hysteria2
-  up: ''
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '🇳🇱NL - udptoos.com #2'
+  password: 'null'
+  port: '9002'
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '🇳🇱NL - udptoos.com #3'
+  password: ''
+  port: '9002'
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇹🇭TH - udptoos.com
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: '42000'
+  server: 103.14.164.30
+  skip-cert-verify: true
+  type: socks5
+  username: route164JIa2CBPxfy
+- name: '🇹🇭TH - udptoos.com #2'
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: '42000'
+  server: 103.14.164.202
+  skip-cert-verify: true
+  type: socks5
+  username: route164JIa2CBPxfy
+- name: '🇳🇱NL - udptoos.com #4'
+  password: 'null'
+  port: '443'
+  server: 185.140.209.235
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '🇳🇱NL - udptoos.com #5'
+  password: ''
+  port: '9002'
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '🇳🇱NL - udptoos.com #6'
+  password: 'null'
+  port: '9002'
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇬🇧GB - udptoos.com
+  password: ''
+  port: '443'
+  server: 37.120.233.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '🇬🇧GB - udptoos.com #2'
+  password: ''
+  port: '443'
+  server: 212.102.63.61
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '🇩🇪DE - udptoos.com #4'
+  password: None
+  port: '443'
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '🇬🇧GB - udptoos.com #3'
+  password: ''
+  port: '443'
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '🇳🇱NL - udptoos.com #7'
+  password: 'null'
+  port: '9002'
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '🇳🇱NL - udptoos.com #8'
+  password: 'null'
+  port: '9002'
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '🇳🇱NL - udptoos.com #9'
+  password: None
+  port: '9002'
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
