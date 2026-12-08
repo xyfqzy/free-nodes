@@ -1,88 +1,11 @@
 proxies:
-- name: 🇫🇮FI - udptoos.com
-  network: ws
-  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
-  port: 443
-  server: 5.222.50.86
-  skip-cert-verify: false
-  sni: 5.222.50.86
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 5.222.50.86
-    path: /connect/c793b4d749868ce5ebc23da06570f20e
-- name: 🇹🇭TH - udptoos.com
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.202
-  skip-cert-verify: false
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: 🇺🇸US - udptoos.com
-  password: 8ajed28p064z
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: false
-  tls: true
-  type: http
-  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-72.56.137.53
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE - udptoos.com
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- fingerprint: ''
+  name: 🇹🇼TW - udptoos.com
+  password: 0324fbc29561
   port: '443'
-  server: 47.254.143.169
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇷🇺RU - udptoos.com
-  network: xhttp
-  port: '443'
-  server: 201.34.142.108
-  servername: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇷🇺RU - udptoos.com #2'
-  network: xhttp
-  port: '443'
-  server: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
-  xudp: true
-- client-fingerprint: edge
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: '🇩🇪DE - udptoos.com #2'
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 153.56.230.6
-  servername: 0592efg.us8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xudp: true
-- name: 🇰🇷KR - udptoos.com
-  password: ''
-  port: '1090'
-  server: 121.169.46.116
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
-  type: socks5
-  username: T2clM0QlM0Q6
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  username: 0324fbc29561
