@@ -1,51 +1,13 @@
 proxies:
-- alpn:
-  - h3
-  client-fingerprint: unsafe
-  encryption: none
-  name: 🇨🇦CA - udptoos.com
-  network: xhttp
-  port: '443'
-  server: 188.114.98.0
-  servername: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03e379c4-3598-4741-a67f-3736b5c394d0
-  xhttp-opts:
-    host: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
-    mode: auto
-    path: /8cmzT1ynu031eIgNw
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
+- down: ''
+  fingerprint: ''
   name: 🇷🇺RU - udptoos.com
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  server: 45.15.179.54
-  servername: bdc5a0t.lt4.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  xudp: true
-- client-fingerprint: edge
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 🇩🇪DE - udptoos.com
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 153.56.230.6
-  servername: 0592efg.us8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xudp: true
+  obfs: ''
+  obfs-password: ''
+  password: 41edb44c8e
+  port: '11592'
+  server: 103.88.243.142
+  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  type: hysteria2
+  up: ''
