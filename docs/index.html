@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>免费节点订阅 | Clash、V2RayN 与 Shadowrocket 使用说明</title>
-    <meta name="description" content="提供 Base64 与 Clash YAML 两种订阅格式，并说明 Clash、V2RayN、Shadowrocket（小火箭）的导入方式、格式限制与安全提示。">
+    <title>免费节点订阅链接 | Base64 与 Clash YAML · udptoos</title>
+    <meta name="description" content="在 nodes.udptoos.com 复制免费节点订阅链接。V2RayN、v2rayNG 和 Shadowrocket（小火箭）选 Base64，Clash 和 Mihomo 选 YAML。提供导入步骤和常见问题解答。">
     <link rel="canonical" href="https://nodes.udptoos.com/">
     <meta property="og:title" content="免费节点订阅：Clash、V2RayN、Shadowrocket">
     <meta property="og:description" content="两种订阅格式、导入说明与公开检测规则。">
@@ -38,7 +38,7 @@
       .choice span { color:var(--muted); font-size:14px; }
       main section { padding:64px 0; border-bottom:1px solid var(--line); }
       .subscriptions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
-      .subscription { display:flex; min-height:184px; flex-direction:column; align-items:flex-start; gap:14px; padding:24px; background:var(--soft); box-shadow:0 0 0 1px var(--line); border-radius:10px; }
+      .subscription { scroll-margin-top:84px; display:flex; min-height:184px; flex-direction:column; align-items:flex-start; gap:14px; padding:24px; background:var(--soft); box-shadow:0 0 0 1px var(--line); border-radius:10px; }
       .subscription strong { font-size:22px; letter-spacing:-.03em; }
       .subscription code { min-width:0; overflow-wrap:anywhere; font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace; color:#242424; }
       .badge { color:var(--green); background:#edf9f0; padding:6px 8px; border-radius:999px; }
@@ -59,8 +59,8 @@
   <body>
     <header><nav class="wrap"><a class="brand" href="/">nodes.udptoos.com</a><div class="navlinks"><a href="#subscriptions">订阅</a><a href="#clients">客户端</a><a href="#method">方法</a><a href="https://github.com/xyfqzy/free-nodes">GitHub</a></div></nav></header>
     <main>
-      <section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Public subscription directory</div><h1>免费节点订阅：选对格式，直接导入。</h1><p>为 Clash、V2RayN、v2rayNG 与 Shadowrocket（小火箭）提供两种清晰的订阅格式；每两小时更新，并公开说明来源、命名和格式校验范围。</p></div><div class="choices"><a class="choice" href="#subscriptions"><div class="eyebrow">For V2RayN &amp; Shadowrocket</div><strong>Base64 通用订阅</strong><span>URI 格式，适合支持多协议订阅的客户端。</span></a><a class="choice" href="#subscriptions"><div class="eyebrow">For Clash &amp; Mihomo</div><strong>Clash YAML 配置</strong><span>YAML 格式，适合 Clash 系配置客户端。</span></a></div></div></section>
-      <section id="subscriptions"><div class="wrap"><div class="eyebrow">Subscriptions</div><h2>先按客户端选择订阅格式</h2><p>所有节点均统一显示为「国旗 + 国家缩写 - udptoos.com」。请复制完整链接，在客户端的订阅或配置入口添加。</p><div class="subscriptions"><article class="subscription"><span class="badge">V2RayN · Shadowrocket</span><strong>Base64 通用订阅</strong><code>https://nodes.udptoos.com/subscriptions/base64.txt</code><a class="button" href="/subscriptions/base64.txt">打开 Base64 订阅</a></article><article class="subscription"><span class="badge">Clash · Mihomo</span><strong>Clash YAML 配置</strong><code>https://nodes.udptoos.com/subscriptions/clash.yaml</code><a class="button" href="/subscriptions/clash.yaml">打开 Clash YAML</a></article></div></div></section>
+      <section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Public subscription directory</div><h1>免费节点订阅链接</h1><p>V2RayN、v2rayNG 和 Shadowrocket（小火箭）选 Base64，Clash 和 Mihomo 选 YAML。每两小时同步一次。</p></div><div class="choices"><a class="choice" href="#base64"><div class="eyebrow">For V2RayN &amp; Shadowrocket</div><strong>Base64 通用订阅</strong><span>URI 格式，适合支持多协议订阅的客户端。</span></a><a class="choice" href="#clash-yaml"><div class="eyebrow">For Clash &amp; Mihomo</div><strong>Clash YAML 配置</strong><span>YAML 格式，适合 Clash 系配置客户端。</span></a></div></div></section>
+      <section id="subscriptions"><div class="wrap"><div class="eyebrow">Subscriptions</div><h2>先按客户端选择订阅格式</h2><p>所有节点均统一显示为「国旗 + 国家缩写 - udptoos.com」。请复制下方完整网址，粘贴到客户端的订阅或配置入口。如果浏览器显示一长串字符，复制地址栏里的网址即可。</p><div class="subscriptions"><article class="subscription" id="base64"><span class="badge">V2RayN · Shadowrocket</span><strong>Base64 通用订阅</strong><code>https://nodes.udptoos.com/subscriptions/base64.txt</code><a class="button" href="/subscriptions/base64.txt">打开 Base64 订阅</a></article><article class="subscription" id="clash-yaml"><span class="badge">Clash · Mihomo</span><strong>Clash YAML 配置</strong><code>https://nodes.udptoos.com/subscriptions/clash.yaml</code><a class="button" href="/subscriptions/clash.yaml">打开 Clash YAML</a></article></div></div></section>
       <section id="clients"><div class="wrap"><div class="eyebrow">Client guides</div><h2>按你的客户端开始</h2><div class="grid"><article><h3>Clash 节点</h3><p>Clash Meta、Mihomo、Clash Verge 与 ClashX 使用 YAML 配置。</p><a href="/clash-subscription.html">查看 Clash 导入教程</a></article><article><h3>V2RayN 节点</h3><p>Windows 上通过订阅分组添加 Base64 链接，再执行更新订阅。</p><a href="/v2rayn-subscription.html">查看 V2RayN 教程</a></article><article><h3>小火箭节点</h3><p>在 Shadowrocket 的 Subscribe 入口添加 Base64 URL 并更新。</p><a href="/shadowrocket-subscription.html">查看小火箭教程</a></article></div></div></section>
       <section id="method"><div class="wrap"><div class="eyebrow">Methodology</div><h2>公开来源，清楚说明处理过程</h2><div class="pipeline"><div><b>01 · SOURCE</b>读取公开 Base64 与 Clash YAML 数据源。</div><div><b>02 · NORMALIZE</b>解析 URI、校验 YAML，并按 IP 地理归属生成国旗和国家缩写。</div><div><b>03 · PUBLISH</b>只发布 Base64 与 Clash YAML 两种可直接导入的格式。</div></div><div class="notice"><strong>格式校验，不承诺可用性。</strong><p>公共节点的速度、稳定性和地区可用性会随网络环境变化；请不要用它们处理账号、支付或其他敏感信息。</p></div></div></section>
       <section><div class="wrap"><div class="eyebrow">Responsible use</div><h2>使用前请了解本地规则</h2><p>本页面仅提供格式与客户端导入说明。请遵守适用法律、服务条款和网络安全要求；不要将公共节点用于敏感账号、支付或其他需保密的数据传输。</p></div></section>
