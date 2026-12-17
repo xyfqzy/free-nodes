@@ -1,422 +1,139 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG - udptoos.com
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: 🇬🇧GB - udptoos.com
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.45
+  server: 82.153.62.163
+  skip-cert-verify: false
+  tls: false
   type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 188.191.111.39
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.154
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 🇩🇪DE - udptoos.com
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.140.209
+  server: 95.177.109.37
+  skip-cert-verify: false
+  tls: false
   type: ss
-- fingerprint: ''
-  name: 🇹🇼TW - udptoos.com
-  password: 0324fbc29561
-  port: '443'
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
   udp: true
-  username: 0324fbc29561
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇷🇺RU - udptoos.com
-  network: xhttp
-  port: '443'
-  server: 201.34.142.108
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 188.191.111.49
+  skip-cert-verify: false
+  tls: false
+  type: ss
   udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇷🇺RU - udptoos.com #2'
-  network: xhttp
-  port: '443'
-  server: 201.34.142.108
-  servername: 201.34.142.108
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.136
+  skip-cert-verify: false
+  tls: false
+  type: ss
   udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: auto
-    path: /assets/nlrelay01/
-  xudp: true
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  encryption: none
+- cipher: aes-256-gcm
   name: 🇺🇸US - udptoos.com
-  network: xhttp
-  port: '443'
-  server: h3.1xu.ccwu.cc
-  servername: h3.1xu.ccwu.cc
-  tls: true
-  type: vless
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.182.117
+  skip-cert-verify: false
+  tls: false
+  type: ss
   udp: true
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-  xhttp-opts:
-    host: h3.1xu.ccwu.cc
-    mode: auto
-    path: /kF81GTyEIKl5kCFh9lbczbn
-  xudp: true
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  encryption: none
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.9
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.117
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇸🇬SG - udptoos.com #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇸🇬SG - udptoos.com #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: '🇺🇸US - udptoos.com #2'
-  network: xhttp
-  port: '443'
-  server: u8.0k0.ccwu.cc
-  servername: u8.0k0.ccwu.cc
-  tls: true
-  type: vless
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.9
+  skip-cert-verify: false
+  tls: false
+  type: ss
   udp: true
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-  xhttp-opts:
-    host: u8.0k0.ccwu.cc
-    mode: auto
-    path: /kF81GTyEIKl5kCFh9lbczbn
-  xudp: true
-- name: 🇹🇭TH - udptoos.com
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: '62000'
-  server: 87.84.49.140
-  skip-cert-verify: true
-  type: socks5
-  username: ks878449260d
-- name: '🇹🇭TH - udptoos.com #2'
-  password: 1pB7HV6u
-  port: '42000'
-  server: 151.246.109.86
-  skip-cert-verify: true
-  type: socks5
-  username: AJ3d9gJw
-- name: '🇹🇭TH - udptoos.com #3'
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: '42000'
-  server: 103.14.164.30
-  skip-cert-verify: true
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: 🇫🇷FR - udptoos.com
-  password: Zn5mR7vA
-  port: '42000'
-  server: 144.56.22.78
-  skip-cert-verify: true
-  type: socks5
-  username: L8wP3kQx
-- alpn:
-  - h2
-  client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-  name: 🇳🇱NL - udptoos.com
-  network: grpc
-  port: '443'
-  server: 187.55.160.3
-  servername: heron-glade.cdn.cachefleet.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #9'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
   udp: true
-  uuid: beba0174-8eaa-4061-b1db-ef1481a9b296
-  xudp: true
-- name: 🇲🇽MX - udptoos.com
-  password: KsPAxZGn
-  port: '42000'
-  server: 94.194.166.52
-  skip-cert-verify: true
-  type: socks5
-  username: userLRgK
-- name: '🇹🇭TH - udptoos.com #4'
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: '62000'
-  server: 87.84.49.206
-  skip-cert-verify: true
-  type: socks5
-  username: ks878449260d
-- name: '🇹🇭TH - udptoos.com #5'
-  password: zdnivBaI
-  port: '62000'
-  server: 109.66.136.242
-  skip-cert-verify: true
-  type: socks5
-  username: r3ZzP8WW
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-  name: 🇵🇱PL - udptoos.com
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  server: 199.19.77.87
-  servername: a5f590g.nl26.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xudp: true
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-  name: 🇫🇮FI - udptoos.com
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  server: 164.5.225.144
-  servername: a5f590g.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xudp: true
-- name: '🇹🇭TH - udptoos.com #6'
-  password: zdnivBaI
-  port: '62000'
-  server: 109.66.136.234
-  skip-cert-verify: true
-  type: socks5
-  username: r3ZzP8WW
-- name: '🇹🇭TH - udptoos.com #7'
-  password: 7b2958
-  port: '42000'
-  server: 103.13.213.185
-  skip-cert-verify: true
-  type: socks5
-  username: usercd7b
-- name: 🇻🇳VN - udptoos.com
-  password: jHsK2gqs
-  port: '62000'
-  server: 103.184.113.84
-  skip-cert-verify: true
-  type: socks5
-  username: qT46DZLv
-- client-fingerprint: safari
-  encryption: none
-  name: '🇷🇺RU - udptoos.com #3'
-  network: xhttp
-  port: '8443'
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  server: r7.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
-  xudp: true
-- name: '🇻🇳VN - udptoos.com #2'
-  password: jHsK2gqs
-  port: '62000'
-  server: 103.184.113.236
-  skip-cert-verify: true
-  type: socks5
-  username: qT46DZLv
-- name: '🇹🇭TH - udptoos.com #8'
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: '42000'
-  server: 103.14.164.202
-  skip-cert-verify: true
-  type: socks5
-  username: route164JIa2CBPxfy
-- client-fingerprint: firefox
-  encryption: none
-  name: '🇫🇮FI - udptoos.com #2'
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: 316b961d2852d759
-  server: 164.5.225.144
-  servername: ba59b8x.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xhttp-opts:
-    path: /62dd00a41072
-  xudp: true
-- name: '🇹🇭TH - udptoos.com #9'
-  password: 1pB7HV6u
-  port: '42000'
-  server: 151.246.109.158
-  skip-cert-verify: true
-  type: socks5
-  username: AJ3d9gJw
-- name: '🇻🇳VN - udptoos.com #3'
-  password: jHsK2gqs
-  port: '62000'
-  server: 103.184.113.190
-  skip-cert-verify: true
-  type: socks5
-  username: qT46DZLv
-- client-fingerprint: firefox
-  name: '🇫🇮FI - udptoos.com #3'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  server: 164.5.225.125
-  servername: 55661dt.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-- name: '🇹🇭TH - udptoos.com #10'
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: '42000'
-  server: 103.14.164.126
-  skip-cert-verify: true
-  type: socks5
-  username: route164JIa2CBPxfy
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: '🇺🇸US - udptoos.com #3'
-  obfs: ''
-  port: '11008'
-  protocol: ''
-  server: 38.6.222.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- name: 🇸🇬SG - udptoos.com
-  password: c0a34a
-  port: '62000'
-  server: 66.80.2.252
-  skip-cert-verify: true
-  type: socks5
-  username: usereb7d
-- name: '🇻🇳VN - udptoos.com #4'
-  password: 480w0Yy4
-  port: '62000'
-  server: 221.133.22.51
-  skip-cert-verify: true
-  type: socks5
-  username: KUs4xRXd
-- name: '🇹🇭TH - udptoos.com #11'
-  password: zdnivBaI
-  port: '62000'
-  server: 109.66.136.35
-  skip-cert-verify: true
-  type: socks5
-  username: r3ZzP8WW
-- name: '🇹🇭TH - udptoos.com #12'
-  password: Ksnervw2
-  port: '42000'
-  server: 87.81.70.250
-  skip-cert-verify: true
-  type: socks5
-  username: user2523
-- name: '🇹🇭TH - udptoos.com #13'
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-  port: '62000'
-  server: 87.83.236.160
-  skip-cert-verify: true
-  type: socks5
-  username: ks8783236c597
-- name: '🇹🇭TH - udptoos.com #14'
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-  port: '62000'
-  server: 87.83.236.228
-  skip-cert-verify: true
-  type: socks5
-  username: ks8783236c597
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: '🇺🇸US - udptoos.com #4'
-  network: ws
-  port: '443'
-  server: 172.67.75.172
-  servername: 9t94rOaC1ew8n93SdrQ.pAgeS.DEV
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-  ws-opts:
-    headers:
-      Host: 9t94roac1ew8n93sdrq.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.110 Safari/537.36
-    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: '🇷🇺RU - udptoos.com #4'
-  network: tcp
-  port: '443'
-  server: 168.113.187.116
-  servername: files.vpvi.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  xudp: true
-- name: '🇹🇭TH - udptoos.com #15'
-  password: wJEDdr08
-  port: '42000'
-  server: 102.129.139.224
-  skip-cert-verify: true
-  type: socks5
-  username: 6ymFhLgB
-- name: '🇹🇭TH - udptoos.com #16'
-  password: wj2sNvDu
-  port: '62000'
-  server: 45.201.36.125
-  skip-cert-verify: true
-  type: socks5
-  username: y2stTQnf
-- name: '🇹🇭TH - udptoos.com #17'
-  password: fAgE2jqK
-  port: '42000'
-  server: 151.246.108.69
-  skip-cert-verify: true
-  type: socks5
-  username: h87527jJ
-- encryption: mlkem768x25519plus.native.0rtt.JrUeWUmM0XPAfzS5u7r1M6tz2x4klhwTaiAhfaQ1Y24
-  name: '🇩🇪DE - udptoos.com #2'
-  network: xhttp
-  port: '43958'
-  server: 51.195.40.174
-  type: vless
-  udp: true
-  uuid: 1b4341e1-2e73-4cc2-bf0d-02f15e96dc2c
-  xhttp-opts:
-    host: www.googletagmanager.com
-    mode: auto
-    path: /
-    x-padding-bytes: 100-1000
-  xudp: true
-- name: '🇻🇳VN - udptoos.com #5'
-  password: 480w0Yy4
-  port: '62000'
-  server: 221.133.22.195
-  skip-cert-verify: true
-  type: socks5
-  username: KUs4xRXd
