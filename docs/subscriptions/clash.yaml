@@ -1,33 +1,37 @@
 proxies:
 - cipher: aes-256-gcm
+  name: 🇺🇸US - udptoos.com
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧GB - udptoos.com
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.163
+  type: ss
+- cipher: aes-256-gcm
   name: 🇸🇬SG - udptoos.com
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 158.173.142.209
+  port: 19999
+  server: 158.173.142.9
   type: ss
-  udp: true
-- name: 🇹🇭TH - udptoos.com
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: '62000'
-  server: 87.84.49.206
-  skip-cert-verify: true
-  type: socks5
-  username: ks878449260d
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US - udptoos.com
-  network: xhttp
-  port: '443'
-  server: h0.1xu.ccwu.cc
-  servername: h0.1xu.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-  xhttp-opts:
-    host: h0.1xu.ccwu.cc
-    mode: auto
-    path: /kF81GTyEIKl5kCFh9lbczbn
-  xudp: true
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.190
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.108
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧GB - udptoos.com #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
+  type: ss
