@@ -1,302 +1,109 @@
 proxies:
-- name: 🇸🇬SG - udptoos.com
-  password: ''
-  port: '9443'
-  server: 149.88.99.209
-  skip-cert-verify: true
+- alterId: '0'
+  cipher: auto
+  name: 🇲🇽MX - udptoos.com
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 151.242.20.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
-  type: http
-  username: ''
-- name: 🇩🇪DE - udptoos.com
-  password: None
-  port: '443'
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇳🇱NL - udptoos.com
-  password: ''
-  port: '443'
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇳🇱NL - udptoos.com #2'
-  password: ''
-  port: '9002'
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇨🇿CZ - udptoos.com
-  password: ''
-  port: '443'
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇷🇴RO - udptoos.com
-  password: ''
-  port: '9002'
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇷🇴RO - udptoos.com #2'
-  password: ''
-  port: '9002'
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - name: 🇧🇦BA - udptoos.com
   password: None
-  port: '9443'
+  port: 9443
   server: 185.164.35.16
   skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
   type: http
-  username: ''
-- name: '🇷🇴RO - udptoos.com #3'
-  password: ''
-  port: '9002'
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇳🇱NL - udptoos.com #3'
-  password: 'null'
-  port: '9002'
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇪🇨EC - udptoos.com
-  password: ''
-  port: '9443'
-  server: 38.165.231.71
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇹🇭TH - udptoos.com
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: '62000'
-  server: 87.84.49.140
-  skip-cert-verify: true
-  type: socks5
-  username: ks878449260d
-- name: '🇹🇭TH - udptoos.com #2'
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: '42000'
-  server: 103.14.164.30
-  skip-cert-verify: true
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: 🇮🇩ID - udptoos.com
-  password: KzL82W3E
-  port: '62000'
-  server: 198.87.102.86
-  skip-cert-verify: true
-  type: socks5
-  username: Q7rN4d2S
-- name: '🇷🇴RO - udptoos.com #4'
-  password: ''
-  port: '9002'
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇵🇹PT - udptoos.com
-  password: ''
-  port: '443'
-  server: 149.22.86.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇷🇴RO - udptoos.com #5'
-  password: ''
-  port: '9002'
-  server: 193.176.84.35
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇧🇪BE - udptoos.com
-  password: ''
-  port: '443'
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇩🇪DE - udptoos.com #2'
-  password: ''
-  port: '9002'
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇩🇪DE - udptoos.com #3'
-  password: None
-  port: '9002'
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇩🇪DE - udptoos.com #4'
-  password: ''
-  port: '9002'
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇬🇧GB - udptoos.com
-  password: ''
-  port: '443'
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇳🇱NL - udptoos.com #4'
-  password: 'null'
-  port: '9002'
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '🇳🇱NL - udptoos.com #5'
-  password: 'null'
-  port: '9002'
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '🇳🇱NL - udptoos.com #6'
-  password: ''
-  port: '9002'
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇳🇱NL - udptoos.com #7'
-  password: 'null'
-  port: '9002'
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '🇳🇱NL - udptoos.com #8'
-  password: None
-  port: '9002'
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇳🇱NL - udptoos.com #9'
-  password: None
-  port: '9002'
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '🇳🇱NL - udptoos.com #10'
-  password: None
-  port: '9002'
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
+  udp: true
+  x-toolall-mihomo: true
 - alpn:
   - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth-str: dongtaiwang.com
   down: '20'
-  name: 🇫🇷FR - udptoos.com
-  port: 55668
-  server: 195.154.44.227
+  name: 🇺🇸US - udptoos.com
+  port: 35678
+  server: 204.202.24.21
   skip-cert-verify: true
   type: hysteria
+  udp: true
   up: '20'
   x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US - udptoos.com
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '100'
+  down: 20 Mbps
   name: '🇺🇸US - udptoos.com #2'
-  obfs: ''
-  port: '35678'
-  protocol: ''
-  server: 204.202.24.20
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  up: '100'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: '🇺🇸US - udptoos.com #3'
-  port: 25673
+  port: 35678
   protocol: udp
-  server: 137.175.82.41
+  server: 204.202.24.21
   skip-cert-verify: true
-  sni: bing.com
+  sni: www.bing.com
   type: hysteria
-  up: 11 Mbps
-- name: '🇷🇴RO - udptoos.com #6'
-  port: 9002
-  server: 193.176.84.20
+  udp: true
+  up: 20 Mbps
+- name: 🇧🇪BE - udptoos.com
+  port: 443
+  server: 146.70.123.98
   skip-cert-verify: true
-  sni: www.bing.com
   tls: true
   type: http
-- name: '🇷🇴RO - udptoos.com #7'
-  port: 9002
-  server: 193.176.84.35
+  udp: true
+- name: 🇩🇪DE - udptoos.com
+  password: None
+  port: 443
+  server: 149.36.50.1
   skip-cert-verify: true
-  sni: www.bing.com
   tls: true
   type: http
-- name: '🇷🇴RO - udptoos.com #8'
+  udp: true
+- name: '🇩🇪DE - udptoos.com #2'
   port: 9002
-  server: 193.176.84.25
+  server: 158.173.154.5
   skip-cert-verify: true
-  sni: www.bing.com
   tls: true
   type: http
+  udp: true
+- name: 🇬🇧GB - udptoos.com
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱NL - udptoos.com
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '🇳🇱NL - udptoos.com #2'
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '🇳🇱NL - udptoos.com #3'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO - udptoos.com
+  password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
