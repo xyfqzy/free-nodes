@@ -1,52 +1,15 @@
 proxies:
-- name: 🇺🇸US - udptoos.com
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: false
-  type: socks5
-  username: JzufiJ62
-- name: 🇹🇭TH - udptoos.com
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.140
-  skip-cert-verify: false
-  type: socks5
-  username: ks878449260d
-- name: 🇯🇵JP - udptoos.com
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  skip-cert-verify: false
-  type: socks5
-  username: paZFN3JA
-- name: '🇯🇵JP - udptoos.com #2'
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  skip-cert-verify: false
-  type: socks5
-  username: paZFN3JA
-- name: 🇳🇱NL - udptoos.com
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
+- alpn:
+  - http/1.1
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇷🇺RU - udptoos.com
+  network: tcp
+  port: '443'
+  server: 168.113.187.116
+  servername: files.vpvi.store
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: '🇳🇱NL - udptoos.com #2'
-  password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '🇳🇱NL - udptoos.com #3'
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+  xudp: true
