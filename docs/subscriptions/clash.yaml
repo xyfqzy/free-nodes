@@ -1,85 +1,35 @@
 proxies:
-- alterId: '0'
-  cipher: auto
-  name: 🇲🇽MX - udptoos.com
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 151.242.20.8
-  servername: xmfhlpy.com
+- name: 🇺🇸US - udptoos.com
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
   skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 🇧🇦BA - udptoos.com
-  password: None
-  port: 9443
-  server: 185.164.35.16
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US - udptoos.com
-  port: 35678
-  server: 204.202.24.21
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: '🇺🇸US - udptoos.com #2'
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  udp: true
-  up: 20 Mbps
-- name: 🇧🇪BE - udptoos.com
-  port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE - udptoos.com
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '🇩🇪DE - udptoos.com #2'
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇬🇧GB - udptoos.com
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  type: socks5
+  username: JzufiJ62
+- name: 🇹🇭TH - udptoos.com
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  skip-cert-verify: false
+  type: socks5
+  username: ks878449260d
+- name: 🇯🇵JP - udptoos.com
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  skip-cert-verify: false
+  type: socks5
+  username: paZFN3JA
+- name: '🇯🇵JP - udptoos.com #2'
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  skip-cert-verify: false
+  type: socks5
+  username: paZFN3JA
 - name: 🇳🇱NL - udptoos.com
-  port: 443
-  server: 149.36.51.129
+  port: 9002
+  server: 84.17.47.125
   skip-cert-verify: true
   tls: true
   type: http
@@ -87,22 +37,15 @@ proxies:
 - name: '🇳🇱NL - udptoos.com #2'
   password: None
   port: 9002
-  server: 84.17.47.149
+  server: 84.17.47.123
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: '🇳🇱NL - udptoos.com #3'
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇷🇴RO - udptoos.com
   password: None
   port: 9002
-  server: 193.176.84.24
+  server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
