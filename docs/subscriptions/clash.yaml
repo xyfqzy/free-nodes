@@ -1,15 +1,13 @@
 proxies:
-- alpn:
-  - http/1.1
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 🇷🇺RU - udptoos.com
-  network: tcp
-  port: '443'
-  server: 168.113.187.116
-  servername: files.vpvi.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  xudp: true
+- name: 🇵🇭PH - udptoos.com
+  password: 1ivrel5u
+  port: 42000
+  server: 103.18.230.167
+  type: socks5
+  username: upnti4lz
+- name: 🇹🇭TH - udptoos.com
+  password: 4bnDELxq
+  port: 62000
+  server: 131.143.142.68
+  type: socks5
+  username: 91X6zEp7
